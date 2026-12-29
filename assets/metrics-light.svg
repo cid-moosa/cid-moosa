@@ -33,7 +33,7 @@
   <text class="kpi-lbl" x="253" y="62">TOTAL STARS</text>
   <text x="253" y="92"><tspan class="kpi-val">28</tspan><tspan class="kpi-sub" dx="8">0 followers</tspan></text>
   <text class="kpi-lbl" x="478" y="62">365D ACTIVITY</text>
-  <text x="478" y="92"><tspan class="kpi-val">216</tspan><tspan class="kpi-acc" dx="8">39 active days</tspan></text>
+  <text x="478" y="92"><tspan class="kpi-val">226</tspan><tspan class="kpi-acc" dx="8">39 active days</tspan></text>
   <text class="kpi-lbl" x="703" y="62">ACCOUNT TENURE</text>
   <text x="703" y="92"><tspan class="kpi-val">2y</tspan><tspan class="kpi-sub" dx="8">est. 2024</tspan></text>
   <line x1="1" y1="112" x2="899" y2="112" stroke="#d0d7de" stroke-width="1"/>
