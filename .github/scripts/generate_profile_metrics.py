@@ -55,9 +55,9 @@ DARK_THEME = ThemePalette(
     primary="#f0f6fc",
     secondary="#8b949e",
     muted="#6e7681",
-    accent="#34d399",
+    accent="#39d353",
     track_bg="#21262d",
-    bar_colors=("#34d399", "#e6edf3", "#94a3b8", "#059669", "#64748b", "#30363d"),
+    bar_colors=("#39d353", "#e6edf3", "#94a3b8", "#2da44e", "#64748b", "#30363d"),
 )
 
 LIGHT_THEME = ThemePalette(
@@ -68,9 +68,9 @@ LIGHT_THEME = ThemePalette(
     primary="#1f2328",
     secondary="#59636e",
     muted="#8c959f",
-    accent="#059669",
+    accent="#2da44e",
     track_bg="#e6ebf1",
-    bar_colors=("#059669", "#1f2328", "#59636e", "#34d399", "#8c959f", "#d0d7de"),
+    bar_colors=("#2da44e", "#1f2328", "#59636e", "#39d353", "#8c959f", "#d0d7de"),
 )
 
 FOCUS_RULES: tuple[tuple[str, tuple[str, ...], tuple[str, ...]], ...] = (
