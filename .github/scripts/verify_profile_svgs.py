@@ -116,7 +116,7 @@ def verify_metrics_svg(svg_path: Path, theme_name: str) -> list[str]:
     if len(kpi_vals) != 4 or any(not val for val in kpi_vals):
         errors.append(f"Expected 4 non-empty .kpi-val metrics in {svg_path}, got {kpi_vals}")
 
-    expected_tokens = ("#0d1117", "#38bdf8") if theme_name == "dark" else ("#ffffff", "#0284c7")
+    expected_tokens = ("#0d1117", "#34d399") if theme_name == "dark" else ("#ffffff", "#059669")
     for token in expected_tokens:
         if token not in content.lower():
             errors.append(f"Missing expected {theme_name} palette token '{token}' in {svg_path}")
