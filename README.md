@@ -1,10 +1,8 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img src="./assets/hero-dark.svg" width="100%" alt="cid-moosa — Arun P.S." />
+  <img src="./assets/hero-dark.svg" width="100%" alt="cid-moosa" />
 </picture>
-
-Systems and digital forensics developer building 64-bit acquisition engines, Linux system tools, Android USB/RF interfaces, and ESP32-S3 firmware.
 
 [GitHub](https://github.com/cid-moosa) · [Email](mailto:arun.p.s2022@protonmail.com)
 
