@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" width="100%" role="img" aria-label="cid-moosa — Arun P.S., Systems, Forensics, Embedded RF">
-  <title>cid-moosa — Arun P.S.</title>
-  <desc>Architectural header for cid-moosa (Arun P.S. — Systems, Forensics, Embedded RF)</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" width="100%" role="img" aria-label="cid-moosa">
+  <title>cid-moosa</title>
+  <desc>Header banner for cid-moosa</desc>
 
   <defs>
     <clipPath id="cardClip">
@@ -200,10 +200,9 @@
       <path d="M 626 150 H 634 M 630 146 V 154" />
     </g>
 
-    <text x="60" y="84" class="title reveal-title">cid-moosa</text>
-    <line x1="60" y1="105" x2="600" y2="105" stroke="#d0d7de" stroke-width="1" class="draw-h" />
-    <line x1="60" y1="105" x2="102" y2="105" stroke="#2da44e" stroke-width="2" class="draw-accent" />
-    <text x="60" y="130" class="descriptor reveal-sub">ARUN P.S. &#183; SYSTEMS &#183; FORENSICS &#183; EMBEDDED RF</text>
+    <text x="60" y="92" class="title reveal-title">cid-moosa</text>
+    <line x1="60" y1="112" x2="600" y2="112" stroke="#d0d7de" stroke-width="1" class="draw-h" />
+    <line x1="60" y1="112" x2="102" y2="112" stroke="#2da44e" stroke-width="2" class="draw-accent" />
 
     <g transform="translate(780, 90)">
       <line x1="-84" y1="0" x2="84" y2="0" stroke="#d0d7de" stroke-width="1" class="draw-axis-h" />
