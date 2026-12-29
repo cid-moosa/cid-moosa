@@ -73,6 +73,45 @@ LIGHT_THEME = ThemePalette(
     bar_colors=("#2da44e", "#1f2328", "#59636e", "#39d353", "#8c959f", "#d0d7de"),
 )
 
+# Official GitHub Linguist language colors.
+GITHUB_LANGUAGE_COLORS: dict[str, str] = {
+    "C++": "#f34b7d",
+    "Kotlin": "#a97bff",
+    "Python": "#3572a5",
+    "JavaScript": "#f1e05a",
+    "TypeScript": "#3178c6",
+    "Java": "#b07219",
+    "Go": "#00add8",
+    "C": "#555555",
+    "C#": "#178600",
+    "Rust": "#dea584",
+    "Shell": "#89e051",
+    "HTML": "#e34c26",
+    "CSS": "#563d7c",
+    "SCSS": "#c6538c",
+    "Lua": "#000080",
+    "Dart": "#00b4ab",
+    "Swift": "#f05138",
+    "Ruby": "#701516",
+    "PHP": "#4f5d95",
+    "Vue": "#41b883",
+    "Svelte": "#ff3e00",
+    "Jupyter Notebook": "#da5b0b",
+    "PowerShell": "#012456",
+    "Batchfile": "#c1f12e",
+    "CMake": "#da3434",
+    "Makefile": "#427819",
+    "Dockerfile": "#384d54",
+    "Other": "#8b949e",
+}
+
+
+def resolve_language_color(name: str, idx: int, theme: ThemePalette) -> str:
+    """Return the official GitHub Linguist color for a language, falling back to theme palette."""
+    if name == "Other":
+        return "#8b949e" if theme.name == "dark" else "#6e7681"
+    return GITHUB_LANGUAGE_COLORS.get(name, theme.bar_colors[min(idx, len(theme.bar_colors) - 1)])
+
 FOCUS_RULES: tuple[tuple[str, tuple[str, ...], tuple[str, ...]], ...] = (
     (
         "Systems & Forensics",
@@ -757,7 +796,7 @@ def render_language_band(metrics: ProfileMetrics, theme: ThemePalette) -> str:
         rects = []
         cursor = 28.0
         for idx, (share, seg_w) in enumerate(zip(metrics.languages, widths)):
-            color = theme.bar_colors[min(idx, len(theme.bar_colors) - 1)]
+            color = resolve_language_color(share.name, idx, theme)
             rects.append(
                 f'      <rect x="{cursor:.2f}" y="138" width="{seg_w:.2f}" height="8" '
                 f'fill="{color}" stroke="{theme.surface}" stroke-width="1.2"/>'
@@ -777,7 +816,7 @@ def _render_language_legend(shares: tuple[LanguageShare, ...], theme: ThemePalet
     items: list[str] = []
     for idx, share in enumerate(shares):
         x = 28.0 + idx * step
-        color = theme.bar_colors[min(idx, len(theme.bar_colors) - 1)]
+        color = resolve_language_color(share.name, idx, theme)
         label_xml = esc(share.name) if len(share.name) <= 12 else f"{esc(share.name[:11])}&#8230;"
         items.append(
             f'  <rect x="{x:.1f}" y="154" width="8" height="8" rx="2" fill="{color}"/>\n'
