@@ -202,7 +202,7 @@
 
     <text x="60" y="84" class="title reveal-title">cid-moosa</text>
     <line x1="60" y1="105" x2="600" y2="105" stroke="#d0d7de" stroke-width="1" class="draw-h" />
-    <line x1="60" y1="105" x2="102" y2="105" stroke="#0284c7" stroke-width="2" class="draw-accent" />
+    <line x1="60" y1="105" x2="102" y2="105" stroke="#059669" stroke-width="2" class="draw-accent" />
     <text x="60" y="130" class="descriptor reveal-sub">ARUN P.S. &#183; SYSTEMS &#183; FORENSICS &#183; EMBEDDED RF</text>
 
     <g transform="translate(780, 90)">
@@ -224,10 +224,10 @@
 
       <circle cx="0" cy="0" r="52" fill="none" stroke="#d0d7de" stroke-width="1" class="draw-ring" />
       <circle cx="0" cy="0" r="28" fill="none" stroke="#8c959f" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="3 4" />
-      <path d="M 9.03 -51.21 A 52 52 0 0 1 51.21 -9.03" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" class="draw-arc" />
+      <path d="M 9.03 -51.21 A 52 52 0 0 1 51.21 -9.03" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" class="draw-arc" />
       <circle cx="0" cy="0" r="8" fill="none" stroke="#d0d7de" stroke-width="1" />
-      <circle cx="0" cy="0" r="4.5" fill="none" stroke="#0284c7" stroke-width="1.2" class="accent-pulse" />
-      <circle cx="0" cy="0" r="3" fill="#0284c7" />
+      <circle cx="0" cy="0" r="4.5" fill="none" stroke="#059669" stroke-width="1.2" class="accent-pulse" />
+      <circle cx="0" cy="0" r="3" fill="#059669" />
     </g>
   </g>
 
