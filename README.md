@@ -8,15 +8,17 @@ Systems and digital forensics developer building 64-bit acquisition engines, Lin
 
 [GitHub](https://github.com/cid-moosa) · [Email](mailto:arun.p.s2022@protonmail.com)
 
-## Selected Work
+## Coolest Projects
 
 | Project | Stack | Summary |
 | :--- | :--- | :--- |
-| [prodiscover](https://github.com/cid-moosa/prodiscover) | `Go` `Python` | 64-bit digital forensics suite combining a Go RAM/disk acquisition, MFT parser, and carver engine with a Tkinter GUI. |
-| [ir-blaster](https://github.com/cid-moosa/ir-blaster) | `Kotlin` `Compose` | Native Android USB-C OTG IR transceiver supporting raw bulk endpoints, waveform visualization, and 100+ device profiles. |
-| [KALI-FOX](https://github.com/cid-moosa/KALI-FOX) | `Python` `Rich` | One-command RTL8188EUS Wi-Fi driver installer for Kali Linux (evolved from [PIPY-FOX](https://github.com/cid-moosa/PIPY-FOX)) with DKMS auto-healing and monitor-mode tooling. |
-| [esp32s3-nrf24-controller](https://github.com/cid-moosa/esp32s3-nrf24-controller) | `C++` `PlatformIO` | ESP32-S3-N16R8 firmware driving single or dual nRF24L01 radios over independent SPI buses with auto-probing and hardware triggers. |
-| [labforge](https://github.com/cid-moosa/labforge) | `Python` `OOXML` | Automated `.docx` layout engine and agent skill resolving Word list/indent bugs, aligning screenshots, and compiling LibreOffice PDFs. |
+| [wasm-deck](https://github.com/cid-moosa/wasm-deck) | `React` `WebAssembly` | Zero-cloud WebAssembly game engine runtime & spatial 3D portal with 560+ verified ports. |
+| [magiclantern-games](https://github.com/cid-moosa/magiclantern-games) | `Lua` `Canon 60D` | Curated game collection and 3D arcade launcher running on a Canon EOS 60D DSLR camera. |
+| [bobo](https://github.com/cid-moosa/bobo) | `C++` `ESP32-S3` | Multi-protocol ESP32-S3 firmware with rotary encoder navigation, mirrored Web UI, RGB control, and Cyber-Owl & Snorty Pig animations. |
+| [prodiscover](https://github.com/cid-moosa/prodiscover) | `Go` `Python` | 64-bit digital forensics suite with Go RAM/disk acquisition, MFT parser, and file carver. |
+| [snorty-android](https://github.com/cid-moosa/snorty-android) | `Kotlin` `Compose` | Wi-Fi auditing & wardriving Android app (`v3.0.0`) with Liquid Glass UI, RF spectrum graph, Maps Wardrive, and encrypted offline vault. |
+| [SavePocket](https://github.com/cid-moosa/SavePocket) | `Kotlin` `Media3` | On-device Android media downloader, FFmpeg converter, and offline Media3 player. |
+| [KALI-FOX](https://github.com/cid-moosa/KALI-FOX) | `Python` `Rich` | One-command RTL8188EUS Wi-Fi driver installer for Kali Linux (built from [PIPY-FOX](https://github.com/cid-moosa/PIPY-FOX) for Parrot OS). |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
