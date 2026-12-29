@@ -42,25 +42,25 @@
   <rect x="28" y="138" width="844" height="8" rx="4" fill="#e6ebf1"/>
   <g clip-path="url(#langBarClip)">
     <g class="bar-reveal">
-      <rect x="28.00" y="138" width="220.45" height="8" fill="#2da44e" stroke="#f6f8fa" stroke-width="1.2"/>
-      <rect x="248.45" y="138" width="176.07" height="8" fill="#1f2328" stroke="#f6f8fa" stroke-width="1.2"/>
-      <rect x="424.52" y="138" width="146.02" height="8" fill="#59636e" stroke="#f6f8fa" stroke-width="1.2"/>
-      <rect x="570.54" y="138" width="89.41" height="8" fill="#39d353" stroke="#f6f8fa" stroke-width="1.2"/>
-      <rect x="659.95" y="138" width="75.65" height="8" fill="#8c959f" stroke="#f6f8fa" stroke-width="1.2"/>
-      <rect x="735.60" y="138" width="136.40" height="8" fill="#d0d7de" stroke="#f6f8fa" stroke-width="1.2"/>
+      <rect x="28.00" y="138" width="220.45" height="8" fill="#f34b7d" stroke="#f6f8fa" stroke-width="1.2"/>
+      <rect x="248.45" y="138" width="176.07" height="8" fill="#a97bff" stroke="#f6f8fa" stroke-width="1.2"/>
+      <rect x="424.52" y="138" width="146.02" height="8" fill="#3572a5" stroke="#f6f8fa" stroke-width="1.2"/>
+      <rect x="570.54" y="138" width="89.41" height="8" fill="#f1e05a" stroke="#f6f8fa" stroke-width="1.2"/>
+      <rect x="659.95" y="138" width="75.65" height="8" fill="#3178c6" stroke="#f6f8fa" stroke-width="1.2"/>
+      <rect x="735.60" y="138" width="136.40" height="8" fill="#6e7681" stroke="#f6f8fa" stroke-width="1.2"/>
     </g>
   </g>
-  <rect x="28.0" y="154" width="8" height="8" rx="2" fill="#2da44e"/>
+  <rect x="28.0" y="154" width="8" height="8" rx="2" fill="#f34b7d"/>
   <text x="41.0" y="162"><tspan class="leg-name">C++</tspan><tspan class="leg-pct" dx="4">26.1%</tspan></text>
-  <rect x="168.7" y="154" width="8" height="8" rx="2" fill="#1f2328"/>
+  <rect x="168.7" y="154" width="8" height="8" rx="2" fill="#a97bff"/>
   <text x="181.7" y="162"><tspan class="leg-name">Kotlin</tspan><tspan class="leg-pct" dx="4">20.9%</tspan></text>
-  <rect x="309.3" y="154" width="8" height="8" rx="2" fill="#59636e"/>
+  <rect x="309.3" y="154" width="8" height="8" rx="2" fill="#3572a5"/>
   <text x="322.3" y="162"><tspan class="leg-name">Python</tspan><tspan class="leg-pct" dx="4">17.3%</tspan></text>
-  <rect x="450.0" y="154" width="8" height="8" rx="2" fill="#39d353"/>
+  <rect x="450.0" y="154" width="8" height="8" rx="2" fill="#f1e05a"/>
   <text x="463.0" y="162"><tspan class="leg-name">JavaScript</tspan><tspan class="leg-pct" dx="4">10.6%</tspan></text>
-  <rect x="590.7" y="154" width="8" height="8" rx="2" fill="#8c959f"/>
+  <rect x="590.7" y="154" width="8" height="8" rx="2" fill="#3178c6"/>
   <text x="603.7" y="162"><tspan class="leg-name">TypeScript</tspan><tspan class="leg-pct" dx="4">9.0%</tspan></text>
-  <rect x="731.3" y="154" width="8" height="8" rx="2" fill="#d0d7de"/>
+  <rect x="731.3" y="154" width="8" height="8" rx="2" fill="#6e7681"/>
   <text x="744.3" y="162"><tspan class="leg-name">Other</tspan><tspan class="leg-pct" dx="4">16.2%</tspan></text>
   <line x1="1" y1="176" x2="899" y2="176" stroke="#d0d7de" stroke-width="1"/>
   <text class="kpi-lbl" x="28" y="201">FOCUS</text>
