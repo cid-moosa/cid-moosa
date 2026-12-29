@@ -27,7 +27,7 @@ Systems and digital forensics developer building 64-bit acquisition engines, Lin
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cid-moosa/cid-moosa/output/github-contribution-grid-snake-dark.svg?v=gh-green-20261229" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cid-moosa/cid-moosa/output/github-contribution-grid-snake.svg?v=gh-green-20261229" />
-  <img src="https://raw.githubusercontent.com/cid-moosa/cid-moosa/output/github-contribution-grid-snake-dark.svg?v=gh-green-20261229" width="100%" alt="GitHub contribution grid snake animation" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
+  <img src="./assets/snake-dark.svg" width="100%" alt="GitHub contribution grid snake animation" />
 </picture>
