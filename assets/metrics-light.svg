@@ -23,7 +23,7 @@
   <rect x="1" y="1" width="898" height="218" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
   <circle class="pulse-dot" cx="31" cy="20" r="3" fill="#2da44e"/>
   <text class="hdr" x="42" y="24">TELEMETRY // @cid-moosa</text>
-  <text class="meta" x="872" y="24" text-anchor="end">NON-FORKED REPOS &#183; SYNCED 2026-12-29</text>
+  <text class="meta" x="872" y="24" text-anchor="end">NON-FORKED REPOS &#183; SYNCED 2026-12-30</text>
   <line x1="1" y1="40" x2="899" y2="40" stroke="#d0d7de" stroke-width="1"/>
   <line x1="225" y1="40" x2="225" y2="112" stroke="#d0d7de" stroke-width="1"/>
   <line x1="450" y1="40" x2="450" y2="112" stroke="#d0d7de" stroke-width="1"/>
@@ -33,35 +33,35 @@
   <text class="kpi-lbl" x="253" y="62">TOTAL STARS</text>
   <text x="253" y="92"><tspan class="kpi-val">28</tspan><tspan class="kpi-sub" dx="8">0 followers</tspan></text>
   <text class="kpi-lbl" x="478" y="62">365D ACTIVITY</text>
-  <text x="478" y="92"><tspan class="kpi-val">226</tspan><tspan class="kpi-acc" dx="8">39 active days</tspan></text>
+  <text x="478" y="92"><tspan class="kpi-val">236</tspan><tspan class="kpi-acc" dx="8">39 active days</tspan></text>
   <text class="kpi-lbl" x="703" y="62">ACCOUNT TENURE</text>
   <text x="703" y="92"><tspan class="kpi-val">2y</tspan><tspan class="kpi-sub" dx="8">est. 2024</tspan></text>
   <line x1="1" y1="112" x2="899" y2="112" stroke="#d0d7de" stroke-width="1"/>
   <text class="kpi-lbl" x="28" y="130">LANGUAGE DISTRIBUTION</text>
-  <text class="meta" x="872" y="130" text-anchor="end">7.22 MB CODE &#183; NON-FORKED</text>
+  <text class="meta" x="872" y="130" text-anchor="end">7.65 MB CODE &#183; NON-FORKED</text>
   <rect x="28" y="138" width="844" height="8" rx="4" fill="#e6ebf1"/>
   <g clip-path="url(#langBarClip)">
     <g class="bar-reveal">
-      <rect x="28.00" y="138" width="220.45" height="8" fill="#f34b7d" stroke="#f6f8fa" stroke-width="1.2"/>
-      <rect x="248.45" y="138" width="176.07" height="8" fill="#a97bff" stroke="#f6f8fa" stroke-width="1.2"/>
-      <rect x="424.52" y="138" width="146.02" height="8" fill="#3572a5" stroke="#f6f8fa" stroke-width="1.2"/>
-      <rect x="570.54" y="138" width="89.41" height="8" fill="#f1e05a" stroke="#f6f8fa" stroke-width="1.2"/>
-      <rect x="659.95" y="138" width="75.65" height="8" fill="#3178c6" stroke="#f6f8fa" stroke-width="1.2"/>
-      <rect x="735.60" y="138" width="136.40" height="8" fill="#6e7681" stroke="#f6f8fa" stroke-width="1.2"/>
+      <rect x="28.00" y="138" width="213.65" height="8" fill="#a97bff" stroke="#f6f8fa" stroke-width="1.2"/>
+      <rect x="241.65" y="138" width="208.02" height="8" fill="#f34b7d" stroke="#f6f8fa" stroke-width="1.2"/>
+      <rect x="449.67" y="138" width="137.86" height="8" fill="#3572a5" stroke="#f6f8fa" stroke-width="1.2"/>
+      <rect x="587.53" y="138" width="84.37" height="8" fill="#f1e05a" stroke="#f6f8fa" stroke-width="1.2"/>
+      <rect x="671.90" y="138" width="71.39" height="8" fill="#3178c6" stroke="#f6f8fa" stroke-width="1.2"/>
+      <rect x="743.29" y="138" width="128.71" height="8" fill="#6e7681" stroke="#f6f8fa" stroke-width="1.2"/>
     </g>
   </g>
-  <rect x="28.0" y="154" width="8" height="8" rx="2" fill="#f34b7d"/>
-  <text x="41.0" y="162"><tspan class="leg-name">C++</tspan><tspan class="leg-pct" dx="4">26.1%</tspan></text>
-  <rect x="168.7" y="154" width="8" height="8" rx="2" fill="#a97bff"/>
-  <text x="181.7" y="162"><tspan class="leg-name">Kotlin</tspan><tspan class="leg-pct" dx="4">20.9%</tspan></text>
+  <rect x="28.0" y="154" width="8" height="8" rx="2" fill="#a97bff"/>
+  <text x="41.0" y="162"><tspan class="leg-name">Kotlin</tspan><tspan class="leg-pct" dx="4">25.3%</tspan></text>
+  <rect x="168.7" y="154" width="8" height="8" rx="2" fill="#f34b7d"/>
+  <text x="181.7" y="162"><tspan class="leg-name">C++</tspan><tspan class="leg-pct" dx="4">24.6%</tspan></text>
   <rect x="309.3" y="154" width="8" height="8" rx="2" fill="#3572a5"/>
-  <text x="322.3" y="162"><tspan class="leg-name">Python</tspan><tspan class="leg-pct" dx="4">17.3%</tspan></text>
+  <text x="322.3" y="162"><tspan class="leg-name">Python</tspan><tspan class="leg-pct" dx="4">16.3%</tspan></text>
   <rect x="450.0" y="154" width="8" height="8" rx="2" fill="#f1e05a"/>
-  <text x="463.0" y="162"><tspan class="leg-name">JavaScript</tspan><tspan class="leg-pct" dx="4">10.6%</tspan></text>
+  <text x="463.0" y="162"><tspan class="leg-name">JavaScript</tspan><tspan class="leg-pct" dx="4">10.0%</tspan></text>
   <rect x="590.7" y="154" width="8" height="8" rx="2" fill="#3178c6"/>
-  <text x="603.7" y="162"><tspan class="leg-name">TypeScript</tspan><tspan class="leg-pct" dx="4">9.0%</tspan></text>
+  <text x="603.7" y="162"><tspan class="leg-name">TypeScript</tspan><tspan class="leg-pct" dx="4">8.5%</tspan></text>
   <rect x="731.3" y="154" width="8" height="8" rx="2" fill="#6e7681"/>
-  <text x="744.3" y="162"><tspan class="leg-name">Other</tspan><tspan class="leg-pct" dx="4">16.2%</tspan></text>
+  <text x="744.3" y="162"><tspan class="leg-name">Other</tspan><tspan class="leg-pct" dx="4">15.2%</tspan></text>
   <line x1="1" y1="176" x2="899" y2="176" stroke="#d0d7de" stroke-width="1"/>
   <text class="kpi-lbl" x="28" y="201">FOCUS</text>
   <rect x="84" y="186" width="166" height="22" rx="5" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
